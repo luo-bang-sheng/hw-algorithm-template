@@ -1,0 +1,4 @@
+playwright>=1.50,<2
+pillow>=11
+qrcode>=8,<9
+zxing-cpp>=2.3,<4

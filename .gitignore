@@ -1,0 +1,6 @@
+.hwenv/
+__pycache__/
+*.pyc
+runs/
+赛题包/*
+!赛题包/.gitkeep
